@@ -1,0 +1,4 @@
+# Motivação e Justificativa
+O problema do abandono de animais trata-se de um problema generalizado em centros urbanos no Brasil. Além de fazer parte de um problema urbano, este fenômeno causa também problemas de saúde pública. A fim de contornar estes efeitos, e também amenizar o sofrimento animal, diversos setores da sociedade civil, organizações governamentais (OG's) e não-governamentais (ONG's) buscam promover ações para adoção consciente de animais em situação de abandono. 
+
+Apesar do esforço, os meios utilizados ainda se baseiam na informalidade ou métodos convencionais. Tendo isso em vista, a proposta deste trabalho visa auxiliar na tarefa de divulgação de animais disponíveis para adoção através de uma plataforma focada em conectar adotantes e pessoas interessadas em adotar animais. Esta plataforma trata-se de uma rede para conectar estes perfis de usuários. 
