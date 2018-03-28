@@ -14,3 +14,15 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 * Auxiliar instituições referentes à causa animal a divulgar suas ações
 * Proporcionar uma ferramenta viável para usuários comuns, instituições governamentais e não-governamentais
 * Estimular a prática da adoção (não apenas viabilizar)
+
+# Requisitos
+## Requisitos Funcionais (RF)
+* RF001 - Cadastrar usuário
+* RF002 - Editar usuário
+* RF003 - Cadastrar animal
+* RF004 - Consultar animais
+* RF005 - Filtrar busca por localização
+
+
+## Requisitos Não Funcionais (RNF)
+* 
