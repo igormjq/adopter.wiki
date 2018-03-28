@@ -20,9 +20,12 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 * RF001 - Cadastrar usuário
 * RF002 - Editar usuário
 * RF003 - Cadastrar animal
-* RF004 - Consultar animais
-* RF005 - Filtrar busca por localização
-
+* RF004 - Manifestar interesse em um animal cadastrado
+* RF005 - Alterar característica do animal
+* RF006 - Alterar status do animal (adotado para disponível)
 
 ## Requisitos Não Funcionais (RNF)
-* 
+* RNF001 - 
+* RNF002 - 
+* RNF003 - 
+* RNF004 - 
