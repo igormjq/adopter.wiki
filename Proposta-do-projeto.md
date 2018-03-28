@@ -10,6 +10,7 @@ Tendo isso em vista, a proposta deste trabalho visa auxiliar na tarefa de divulg
 O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promover a adoção responsável de animais, bem como espaços destinados a divulgação de feiras de adoção.
 
 ## Objetivos Específicos
-* Facilitar a conexão de adotantes com a oferta de animais disponíveis para adoção via localização
+* Facilitar a conexão de adotantes com a oferta de animais disponíveis para adoção com base em localização geográfica
 * Auxiliar instituições referentes à causa animal a divulgar suas ações
-* Proporcionar uma ferramenta viável para instituições governamentais e não-governamentais
+* Proporcionar uma ferramenta viável para usuários comuns, instituições governamentais e não-governamentais
+* Estimular a prática da adoção (não apenas viabilizar)
