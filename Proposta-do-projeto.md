@@ -1,7 +1,7 @@
 # Motivação e Justificativa
 O abandono de animais se trata de um problema generalizado em centros urbanos no Brasil. Além de fazer parte de um problema urbano, esse fenômeno causa também problemas de saúde pública. A fim de contornar esses efeitos, e também amenizar o sofrimento animal, diversos setores da sociedade civil, organizações governamentais (OG's) e não-governamentais (ONG's) buscam promover ações para adoção consciente de animais em situação de abandono. 
 
-Apesar do esforço, os meios utilizados para atingir tal objetivo ainda se baseiam na informalidade ou métodos convencionais. Mesmo quando apoiados por meios tecnológicos - como grupos de WhatsApp e Facebook - ainda não existe uma plataforma moderna e de boa usabilidade exclusivamente voltada à causa. 
+Apesar do esforço, os meios utilizados para atingir tal objetivo ainda se baseiam na informalidade ou métodos convencionais pouco efetivos. Mesmo quando apoiados por meios tecnológicos - como grupos de WhatsApp e Facebook - ainda não existe uma plataforma moderna e de boa usabilidade exclusivamente voltada à causa. 
 
 Tendo isso em vista, a proposta deste trabalho visa auxiliar na tarefa de divulgação de animais disponíveis para adoção através de uma plataforma focada em conectar pessoas com animais a disposição para adoção com adotantes. Trata-se de uma rede com intuito exclusivo de promover a adoção de animais e também divulgação de feiras e da causa animal em geral.
 
@@ -23,9 +23,12 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 * RF004 - Manifestar interesse em um animal cadastrado
 * RF005 - Alterar característica do animal
 * RF006 - Alterar status do animal (adotado para disponível)
+* RF007 - Consultar lista de interessados em determinado animal
+* RF008 - Cadastrar feiras de adoção
 
 ## Requisitos Não Funcionais (RNF)
-* RNF001 - 
-* RNF002 - 
-* RNF003 - 
-* RNF004 - 
+* RNF001 - Gerar estatísticas referentes a animais adotados
+* RNF002 - Autenticar _login_ via _web token_
+* RNF003 - Cadastrar de animais apenas _online_
+* RNF004 - Cadastrar apenas cães e gatos entre os animais
+* RNF005 - Implementar sistema de recompensas para organizações
