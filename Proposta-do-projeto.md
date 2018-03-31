@@ -44,20 +44,20 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 # Cronograma
 
-|                                                                                                 	| Mar 	| Abr 	| Mai 	| Jun 	| Jul 	| Ago 	| Set 	| Out 	| Nov 	| Dez 	|
-|-------------------------------------------------------------------------------------------------	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|
-| Inicialização do repositório, objetivos geral e específicos, requisitos do sistema e cronograma 	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|     	|
-| Estudar o _framework_ React Native                                                              	|     	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|     	|     	|     	|     	|
-| Criar diagrama ER - Banco de Dados                                                              	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|
-| Elaborar fluxo de telas                                                                         	|     	|     	|  ■  	|  ■  	|     	|     	|     	|     	|     	|     	|
-| Elaborar interface gráfica                                                                      	|     	|     	|     	|  ■  	|  ■  	|     	|     	|     	|     	|     	|
-| Implementar CRUD de animais                                                                     	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|
-| Implementar CRUD de usuários                                                                    	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|
-| Implementar sistema de login autenticado                                                        	|     	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|
-| Implementar sistema de comunicação intra-usuários                                               	|     	|     	|     	|     	|     	|  ■  	|     	|     	|     	|     	|
-| Implementar filtros de busca                                                                    	|     	|     	|     	|     	|     	|     	|  ■  	|     	|     	|     	|
-| Implementar espaço de divulgação de eventos e feiras                                            	|     	|     	|     	|     	|     	|     	|     	|  ■  	|     	|     	|
-| Implementar espaço para denúncias                                                               	|     	|     	|     	|     	|     	|     	|     	|  ■  	|     	|     	|
-| Hospedar sistema em servidor em nuvem                                                           	|     	|     	|     	|     	|     	|     	|     	|     	|  ■  	|     	|
-| Testar funcionalidades                                                                          	|     	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|
-| Elaborar relatório                                                                              	|     	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|
+|                                                      	| Mar 	| Abr 	| Mai 	| Jun 	| Jul 	| Ago 	| Set 	| Out 	| Nov 	| Dez 	|
+|------------------------------------------------------	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|-----	|
+| Inicialização do repositório                         	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|     	|
+| Estudar o _framework_ React Native                   	|     	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|     	|     	|     	|     	|
+| Criar diagrama ER - Banco de Dados                   	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|
+| Elaborar fluxo de telas                              	|     	|     	|  ■  	|  ■  	|     	|     	|     	|     	|     	|     	|
+| Elaborar interface gráfica                           	|     	|     	|     	|  ■  	|  ■  	|     	|     	|     	|     	|     	|
+| Implementar CRUD de animais                          	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|
+| Implementar CRUD de usuários                         	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|     	|
+| Implementar sistema de login autenticado             	|     	|     	|  ■  	|     	|     	|     	|     	|     	|     	|     	|
+| Implementar sistema de comunicação intra-usuários    	|     	|     	|     	|     	|     	|  ■  	|     	|     	|     	|     	|
+| Implementar filtros de busca                         	|     	|     	|     	|     	|     	|     	|  ■  	|     	|     	|     	|
+| Implementar espaço de divulgação de eventos e feiras 	|     	|     	|     	|     	|     	|     	|     	|  ■  	|     	|     	|
+| Implementar espaço para denúncias                    	|     	|     	|     	|     	|     	|     	|     	|  ■  	|     	|     	|
+| Hospedar sistema em servidor em nuvem                	|     	|     	|     	|     	|     	|     	|     	|     	|  ■  	|     	|
+| Testar funcionalidades                               	|     	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|
+| Elaborar relatório                                   	|     	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|  ■  	|
