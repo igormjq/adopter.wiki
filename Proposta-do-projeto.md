@@ -44,87 +44,20 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 # Cronograma
 
-<table>
-        <thead>
-            <tr>
-                <th></th>
-                <th>MAR</th>
-                <th>ABR</th>
-                <th>MAI</th>
-                <th>JUN</th>
-                <th>JUL</th>
-                <th>AGO</th>
-                <th>SET</th>
-                <th>OUT</th>
-                <th>NOV</th>
-                <th>DEZ</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Inicilizar Wiki do projeto</td>
-                <td style="text-align: center;">■</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-            </tr>
-            <tr>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-            </tr>
-            <tr>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-            </tr>
-            <tr>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-            </tr>
-            <tr>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-                <td>lorem</td>
-            </tr>
-        </tbody>
-    </table>
+|                                                                                                 | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|-------------------------------------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| Inicialização do repositório, objetivos geral e específicos, requisitos do sistema e cronograma |  ■  |     |     |     |     |     |     |     |     |     |
+| Estudar o _framework_ React Native                                                              |     |  ■  |  ■  |  ■  |  ■  |  ■  |     |     |     |     |
+| Criar diagrama ER - Banco de Dados                                                              |     |  ■  |     |     |     |     |     |     |     |     |
+| Elaborar fluxo de telas                                                                         |     |     |  ■  |  ■  |     |     |     |     |     |     |
+| Elaborar interface gráfica                                                                      |     |     |     |  ■  |  ■  |     |     |     |     |     |
+| Implementar CRUD de animais                                                                     |     |  ■  |     |     |     |     |     |     |     |     |
+| Implementar CRUD de usuários                                                                    |     |  ■  |     |     |     |     |     |     |     |     |
+| Implementar sistema de login autenticado                                                        |     |     |  ■  |     |     |     |     |     |     |     |
+| Implementar sistema de comunicação intra-usuários                                               |     |     |     |     |     |  ■  |     |     |     |     |
+| Implementar filtros de busca                                                                    |     |     |     |     |     |     |  ■  |     |     |     |
+| Implementar espaço de divulgação de eventos e feiras                                            |     |     |     |     |     |     |     |  ■  |     |     |
+| Implementar espaço para denúncias                                                               |     |     |     |     |     |     |     |  ■  |     |     |
+| Hospedar sistema em servidor em nuvem                                                           |     |     |     |     |     |     |     |     |  ■  |     |
+| Testar funcionalidades                                                                          |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
+| Elaborar relatório                                                                              |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
