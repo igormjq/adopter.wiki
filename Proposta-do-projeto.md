@@ -41,3 +41,90 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 * RNF002 - Autenticar _login_ via _web token_
 * RNF003 - Funcionamento exclusivamente _online_
 * RNF004 - Cadastrar apenas cães e gatos entre os animais
+
+# Cronograma
+
+<table>
+        <thead>
+            <tr>
+                <th></th>
+                <th>MAR</th>
+                <th>ABR</th>
+                <th>MAI</th>
+                <th>JUN</th>
+                <th>JUL</th>
+                <th>AGO</th>
+                <th>SET</th>
+                <th>OUT</th>
+                <th>NOV</th>
+                <th>DEZ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Inicilizar Wiki do projeto</td>
+                <td style="text-align: center;">■</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+            </tr>
+            <tr>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+            </tr>
+            <tr>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+            </tr>
+            <tr>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+            </tr>
+            <tr>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+                <td>lorem</td>
+            </tr>
+        </tbody>
+    </table>
