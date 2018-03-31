@@ -1,3 +1,7 @@
+![](https://github.com/javielrezende/ajudequemajuda/raw/master/arquivos/logo_senac.png)
+
+# Adopter - O app da causa animal
+
 # Motivação e Justificativa
 O abandono de animais se trata de um problema generalizado em centros urbanos no Brasil. Além de fazer parte de um problema urbano, esse fenômeno causa também problemas de saúde pública. A fim de contornar esses efeitos, e também amenizar o sofrimento animal, diversos setores da sociedade civil, organizações governamentais (OG's) e não-governamentais (ONG's) buscam promover ações para adoção consciente de animais em situação de abandono. 
 
