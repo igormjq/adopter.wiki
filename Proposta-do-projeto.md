@@ -27,24 +27,28 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Requisitos Funcionais (RF)
 
-* RF001 - Cadastrar usuário
-* RF002 - Editar usuário
-* RF003 - Cadastrar animal
-* RF004 - Manifestar interesse em um animal cadastrado
-* RF005 - Alterar característica do animal
-* RF006 - Alterar status do animal (adotado para disponível)
-* RF007 - Consultar lista de interessados em determinado animal (apenas usuário que cadastrou o animal)
-* RF008 - Cadastrar feiras de adoção
-* RF009 - Registrar denúncia
-* RF010 - Possibilitar envio e recebimento de mensagens entre usuários
-* RF011 - Possibilitar ao usuário fazer um _review_ do processo de adoção
+* Gerenciar usuário
+* * Cadastrar usuário
+* * Editar usuário
+* * Deletar usuário
+* Gerenciar animal
+* * Cadastrar animal
+* * Editar animal
+* * Deletar animal
+* Manifestar interesse em um animal cadastrado
+** O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual adicionará o interessado na listagem de interesse. Esta listagem será acessível apenas para o usuário que cadastrou o animal em questão.
+* Gerenciar feiras de adoção
+* Registrar denúncia
+* Possibilitar troca de mensagens entre usuários
+* * Trata-se de um sistema de mensagem com caixa de entrada
+* Conectividade com _internet_
+* Gerar estatísticas
+* * Possibilitar retorno estatístico para eventual divulgação de dados oficiais
 
 ## Requisitos Não Funcionais (RNF)
 
-* RNF001 - Gerar estatísticas referentes a animais adotados
-* RNF002 - Autenticar _login_ via _web token_
-* RNF003 - Funcionamento exclusivamente _online_
-* RNF004 - Cadastrar apenas cães e gatos entre os animais
+* Autenticar _login_ via _web token_
+* Cadastrar apenas cães e gatos entre os animais
 
 # Cronograma
 
@@ -62,6 +66,6 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 | Implementar filtros de busca                         |     |     |     |     |     |     |  ■  |     |     |     |
 | Implementar espaço de divulgação de eventos e feiras |     |     |     |     |     |     |     |  ■  |     |     |
 | Implementar espaço para denúncias                    |     |     |     |     |     |     |     |  ■  |     |     |
-| Hospedar sistema em servidor em nuvem                |     |     |     |     |     |     |     |     |  ■  |     |
+| Hospedar sistema em servidor em nuvem                |     |     |     |  ■  |     |     |     |     |     |     |
 | Testar funcionalidades                               |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
-| Elaborar relatório                                   |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
+| Elaborar relatório                                   |     |  ■  |  ■  |  ■  |    |   |   |   |   |   |
