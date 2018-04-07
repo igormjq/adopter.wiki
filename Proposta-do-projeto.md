@@ -90,6 +90,8 @@ Link: https://itunes.apple.com/br/app/adote-pets/id907582933?mt=8
 
 # Cronograma
 
+Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
+
 |                                                      | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Inicialização do repositório                         |  ✓  |     |     |     |     |     |     |     |     |     |
