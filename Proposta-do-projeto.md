@@ -50,12 +50,14 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 * Autenticar _login_ via _web token_
 * Cadastrar apenas cães e gatos entre os animais
 * Compatibilidade com sistemas Android e iOS
+* Uso de _frameworks_ React.js e React Native
+* Possibilidade de cadastro autenticado com API do Facebook
 
 # Sistemas semelhantes
 ## Adopets
 Trata-se de um sistema _web_, utilizado nos Estados Unidos, para auxiliar abrigos e instituições a cadastrar animais para adoção.
 
-## Qual o diferencial em relação ao Adopter?
+### Qual o diferencial em relação ao Adopter?
 O sistema Adopets tem seu foco em instituições adotantes, não possibilitando ao usuário comum de cadastrar animais. Isso limita a participação das pessoas na rede, as quais muitas vezes encontram um animal e querem disponibilizar para adoção. 
 Além disso, uma gama maior de animais é disponibilizada no Adopets, como coelhos, pássaros, etc enquanto o foco do Adopter é apenas cães e gatos. Isso devido ao panorama no Brasil ser muito diferente dos EUA, pois a questão do abandono nos países subdesenvolvidos é maior que a de países desenvolvidos.
 
