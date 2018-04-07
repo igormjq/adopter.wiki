@@ -1,7 +1,11 @@
 ![](https://github.com/javielrezende/ajudequemajuda/raw/master/arquivos/logo_senac.png)  
 
-![](https://i.imgur.com/rzhW7B3.png)
+***
 
+**Orientando**: Igor Marini Jaekel Quevedo  
+**Orientador**: Prof. Me. Angelo Gonçalves da Luz
+
+![](https://i.imgur.com/rzhW7B3.png)
 
 
 # Motivação e Justificativa
@@ -88,9 +92,9 @@ Link: https://itunes.apple.com/br/app/adote-pets/id907582933?mt=8
 
 |                                                      | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Inicialização do repositório                         |  ■  |     |     |     |     |     |     |     |     |     |
-| Estudar tecnologias escolhidas                       |     |  ■  |  ■  |  ■  |  ■  |  ■  |     |     |     |     |
-| Elaborar diagrama ER                                 |     |  ■  |     |     |     |     |     |     |     |     |
+| Inicialização do repositório                         |  ✓  |     |     |     |     |     |     |     |     |     |
+| Estudar tecnologias escolhidas                       |     |  ○  |  ■  |  ■  |  ■  |  ■  |     |     |     |     |
+| Elaborar diagrama ER                                 |     |  ○  |     |     |     |     |     |     |     |     |
 | Elaborar fluxo de telas                              |     |     |  ■  |  ■  |     |     |     |     |     |     |
 | Elaborar interface gráfica                           |     |     |     |  ■  |  ■  |     |     |     |     |     |
 | Implementar CRUD de animais                          |     |  ■  |     |     |     |     |     |     |     |     |
@@ -102,4 +106,10 @@ Link: https://itunes.apple.com/br/app/adote-pets/id907582933?mt=8
 | Implementar espaço para denúncias                    |     |     |     |     |     |     |     |  ■  |     |     |
 | Hospedar sistema em servidor em nuvem                |     |     |     |  ■  |     |     |     |     |     |     |
 | Testar funcionalidades                               |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
-| Elaborar relatório                                   |     |  ■  |  ■  |  ■  |    |   |   |   |   |   |
+| Elaborar relatório                                   |     |  ○  |  ■  |  ■  |    |   |   |   |   |   |
+
+
+Legenda:  
+✓ - Tarefa concluida  
+○ - Tarefa em andamento  
+■ - Tarefa a ser desenvolvida
