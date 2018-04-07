@@ -17,8 +17,10 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Objetivos Específicos
 
-* Estudar a utilização do _frameworks_ React.js e React-Native
+* Estudar a utilização do _framework_ React.js
+* Estudar a utilização da biblioteca de desenvolvimento _mobile_ híbrido React Native
 * Elaborar diagrama ER
+* Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
 * Aprimorar conhecimento sobre API's de localização
 * Pesquisar legislação vigente a respeito de assuntos relacionados a adoção e cuidados com os animais
