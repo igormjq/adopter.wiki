@@ -27,7 +27,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Requisitos Funcionais (RF)
 
-**RF001** - Gerenciar usuário  
+**RF001** - Gerenciar usuário
 * Cadastrar usuário
 * Editar usuário
 * Deletar usuário  
@@ -42,7 +42,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 **RF004** - Gerenciar feiras de adoção  
 **RF005** - Registrar denúncia  
-**RF006** Possibilitar troca de mensagens entre usuários    
+**RF006** - Possibilitar troca de mensagens entre usuários    
  * Trata-se de um sistema de mensagem com caixa de entrada. 
   
 **RF007** - Conectividade com _internet_  
@@ -56,7 +56,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 **RNF003** - Compatibilidade com sistemas Android e iOS  
 **RNF004** - Uso de _frameworks_ React.js e React Native   
 **RNF005** - Possibilidade de cadastro autenticado com API do Facebook  
-**RNF006** - Estrutura _back-end_ desenvolvido em Javascript com Node.js
+**RNF006** - Estrutura _back-end_ desenvolvida em Javascript com Node.js
 
 # Sistemas semelhantes
 ## Adopets
