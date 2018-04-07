@@ -27,31 +27,36 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Requisitos Funcionais (RF)
 
-* Gerenciar usuário
-* * Cadastrar usuário
-* * Editar usuário
-* * Deletar usuário
-* Gerenciar animal
-* * Cadastrar animal
-* * Editar animal
-* * Deletar animal
-* Manifestar interesse em um animal cadastrado
-** O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual adicionará o interessado na listagem de interesse. Esta listagem será acessível apenas para o usuário que cadastrou o animal em questão.
-* Gerenciar feiras de adoção
-* Registrar denúncia
-* Possibilitar troca de mensagens entre usuários
-* * Trata-se de um sistema de mensagem com caixa de entrada
-* Conectividade com _internet_
-* Gerar estatísticas
-* * Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pelo aplicativo
+**RF001** - Gerenciar usuário  
+* Cadastrar usuário
+* Editar usuário
+* Deletar usuário  
+
+**RF002** - Gerenciar animal  
+* Cadastrar animal
+* Editar animal
+* Deletar animal  
+
+**RF003** - Manifestar interesse em um animal cadastrado  
+* O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual adicionará o interessado na listagem de interesse. Esta listagem será acessível apenas para o usuário que cadastrou o animal em questão.
+
+**RF004** - Gerenciar feiras de adoção  
+**RF005** - Registrar denúncia  
+**RF006** Possibilitar troca de mensagens entre usuários    
+ * Trata-se de um sistema de mensagem com caixa de entrada. 
+  
+**RF007** - Conectividade com _internet_  
+**RF008** - Gerar estatísticas  
+*  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pelo aplicativo.
 
 ## Requisitos Não Funcionais (RNF)
 
-* Autenticar _login_ via _web token_
-* Cadastrar apenas cães e gatos entre os animais
-* Compatibilidade com sistemas Android e iOS
-* Uso de _frameworks_ React.js e React Native
-* Possibilidade de cadastro autenticado com API do Facebook
+**RNF001** - Autenticar _login_ via _web token_    
+**RNF002** - Cadastrar apenas cães e gatos entre os animais  
+**RNF003** - Compatibilidade com sistemas Android e iOS  
+**RNF004** - Uso de _frameworks_ React.js e React Native   
+**RNF005** - Possibilidade de cadastro autenticado com API do Facebook  
+**RNF006** - Estrutura _back-end_ desenvolvido em Javascript com Node.js
 
 # Sistemas semelhantes
 ## Adopets
