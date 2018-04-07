@@ -31,7 +31,8 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
-* Aprimorar conhecimento sobre API's de localização
+* Aprimorar conhecimento sobre _API_'s de localização
+* Analisar aplicações semelhantes já existentes
 * Pesquisar legislação vigente a respeito de assuntos relacionados a adoção e cuidados com os animais
 
 # Requisitos
