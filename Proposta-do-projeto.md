@@ -55,7 +55,7 @@ Segue abaixo a lista de requisitos do sistema.
 * O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual adicionará o interessado na listagem de interesse. Esta listagem será acessível apenas para o usuário que cadastrou o animal em questão.
 
 **RF004** - Gerenciar feiras de adoção  
-**RF005** - Registrar denúncia  
+**RF005** - Registrar causa no mural  
 **RF006** - Possibilitar troca de mensagens entre usuários    
  * Trata-se de um sistema de mensagem com caixa de entrada. 
   
@@ -70,8 +70,8 @@ Segue abaixo a lista de requisitos do sistema.
 **RNF003** - Compatibilidade com sistemas Android e iOS  
 **RNF004** - Uso de _frameworks_ React.js e React Native   
 **RNF005** - Possibilidade de cadastro autenticado com API do Facebook  
-**RNF006** - Estrutura _back-end_ desenvolvida em Javascript com Node.js
-**RNF007** - Possibilitar ao usuário fazer _upload_ de fotos nas áreas de denúncia
+**RNF006** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
+**RNF007** - Possibilitar ao usuário fazer _upload_ de fotos no mural
 
 # Sistemas semelhantes
 Para fins de estudos, foram identificados dois sistemas semelhantes nas lojas Google Play e Apple Store. Abaixo, uma pequena descrição dos mesmos.
