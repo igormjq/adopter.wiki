@@ -90,6 +90,17 @@ Esse sistema se trata de uma aplicação _mobile_ para publicação de animais p
 
 Link: https://itunes.apple.com/br/app/adote-pets/id907582933?mt=8 
 
+# Diagramas de Caso de Uso
+A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para consulta e outro para gerenciamento (alimentar o conteúdo da API).
+
+## Aplicativo de consulta
+
+![](https://i.imgur.com/sigcnDW.jpg)
+
+## Aplicativo de gerenciamento
+
+![](https://i.imgur.com/NCCX8eo.jpg)
+
 # Cronograma
 
 Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
