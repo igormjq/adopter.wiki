@@ -99,7 +99,7 @@ A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para c
 
 ## Aplicativo de gerenciamento
 
-![](https://i.imgur.com/NCCX8eo.jpg)
+![](https://i.imgur.com/veX5Rct.jpg)
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
