@@ -101,6 +101,13 @@ A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para c
 
 ![](https://i.imgur.com/NCCX8eo.jpg)
 
+# Tecnologias 
+Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
+* Node.js - _Engine_ para interpretar código Javascript para utilização no _back-end_
+* Express.js - _framework_ para Node.js
+* React Native - _framework_ para elaboração de aplicativos híbridos utilizando Javascript
+* MongoDB - Banco de dados não-relacional orientado a documentos JSON
+
 # Cronograma
 
 Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
