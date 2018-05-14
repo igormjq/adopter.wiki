@@ -55,7 +55,9 @@ Segue abaixo a lista de requisitos do sistema.
 * O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual adicionará o interessado na listagem de interesse. Esta listagem será acessível apenas para o usuário que cadastrou o animal em questão.
 
 **RF004** - Gerenciar feiras de adoção  
-**RF005** - Registrar causa no mural  
+**RF005** - Registrar denúncia 
+* O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural. 
+
 **RF006** - Possibilitar troca de mensagens entre usuários    
  * Trata-se de um sistema de mensagem com caixa de entrada. 
   
@@ -99,7 +101,7 @@ A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para c
 
 ## Aplicativo de gerenciamento
 
-![](https://i.imgur.com/veX5Rct.jpg)
+![](https://i.imgur.com/uHUW5PY.jpg)
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
