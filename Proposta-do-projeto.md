@@ -103,6 +103,9 @@ A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para c
 
 ![](https://i.imgur.com/uHUW5PY.jpg)
 
+## Proposta de diagrama ER
+![](https://i.imgur.com/AVbqOiK.png)
+
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 * Node.js - _Engine_ para interpretar código Javascript para utilização no _back-end_
