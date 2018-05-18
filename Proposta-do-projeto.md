@@ -120,8 +120,8 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 |                                                      | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Inicialização do repositório                         |  ✓  |     |     |     |     |     |     |     |     |     |
-| Estudar tecnologias escolhidas                       |     |  ○  |  ■  |  ■  |  ■  |  ■  |     |     |     |     |
-| Elaborar diagrama ER                                 |     |  ○  |     |     |     |     |     |     |     |     |
+| Estudar tecnologias escolhidas                       |     |  ✓  |  ■  |  ■  |  ■  |  ■  |     |     |     |     |
+| Elaborar diagrama ER                                 |     |  ✓  |     |     |     |     |     |     |     |     |
 | Elaborar fluxo de telas                              |     |     |  ■  |  ■  |     |     |     |     |     |     |
 | Elaborar interface gráfica                           |     |     |     |  ■  |  ■  |     |     |     |     |     |
 | Implementar CRUD de animais                          |     |  ○  |     |     |     |     |     |     |     |     |
