@@ -124,8 +124,8 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 | Elaborar diagrama ER                                 |     |  ✓  |     |     |     |     |     |     |     |     |
 | Elaborar fluxo de telas                              |     |     |  ■  |  ■  |     |     |     |     |     |     |
 | Elaborar interface gráfica                           |     |     |     |  ■  |  ■  |     |     |     |     |     |
-| Implementar CRUD de animais                          |     |  ○  |     |     |     |     |     |     |     |     |
-| Implementar CRUD de usuários                         |     |  ■  |     |     |     |     |     |     |     |     |
+| Implementar CRUD de animais                          |     |  ○  |  ○   |     |     |     |     |     |     |     |
+| Implementar CRUD de usuários                         |     |     |  ■   |     |     |     |     |     |     |     |
 | Implementar sistema de login autenticado             |     |     |  ■  |     |     |     |     |     |     |     |
 | Implementar sistema de comunicação intra-usuários    |     |     |     |     |     |  ■  |     |     |     |     |
 | Implementar filtros de busca                         |     |     |     |     |     |     |  ■  |     |     |     |
