@@ -97,7 +97,7 @@ A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para c
 
 ## Aplicativo de consulta
 
-![](https://i.imgur.com/sigcnDW.jpg)
+![](https://i.imgur.com/IDttgqp.png)
 
 ## Aplicativo de gerenciamento
 
