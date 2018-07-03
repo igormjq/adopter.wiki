@@ -123,7 +123,7 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 | Estudar tecnologias escolhidas                       |     |  ✓  |  ✓  |  ✓ |  ○  |  ■  |     |     |     |     |
 | Elaborar diagrama ER                                 |     |  ✓  |     |     |     |     |     |     |     |     |
 | Elaborar fluxo de telas                              |     |     |     |     |  ○   |     |     |     |     |     |
-| Elaborar interface gráfica                           |     |     |     |  ✓  |  ■  |  ■  |     |     |     |     |
+| Elaborar interface gráfica                           |     |     |     |  ✓  |  ○  |  ■  |  ■  |     |     |     |
 | Implementar CRUD de animais                          |     |  ✓  |  ✓   |  ✓   |     |     |     |     |     |     |
 | Implementar CRUD de usuários                         |     |     |  ✓   |     |     |     |     |     |     |     |
 | Implementar sistema de login autenticado             |     |     |  ✓  |     |     |     |     |     |     |     |
@@ -131,7 +131,7 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 | Implementar filtros de busca                         |     |     |     |     |     |     |  ■  |     |     |     |
 | Implementar espaço de divulgação de eventos e feiras |     |     |     |     |     |     |     |  ■  |     |     |
 | Implementar espaço para denúncias                    |     |     |     |     |     |     |     |  ■  |     |     |
-| Hospedar sistema em servidor em nuvem                |     |     |     |  ■  |     |     |     |     |     |     |
+| Hospedar sistema em servidor em nuvem                |     |     |     |  ✓  |     |     |     |     |     |     |
 | Testar funcionalidades                               |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
 | Elaborar relatório                                   |     |  ○  |  ■  |  ■  |    |   |   |   |   |   |
 
