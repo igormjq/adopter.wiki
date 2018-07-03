@@ -90,7 +90,7 @@ Link: https://www.adopets.org/
 ## Adote Pets
 Esse sistema se trata de uma aplicação _mobile_ para publicação de animais para adoção. Foi analisado uma grande quantidade de _reviews_ negativos em relação a essa plataforma.
 
-Link: https://itunes.apple.com/br/app/adote-pets/id907582933?mt=8 
+Link: http://adotepets.com/
 
 # Diagramas de Caso de Uso
 A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para consulta e outro para gerenciamento (alimentar o conteúdo da API).
@@ -120,13 +120,13 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 |                                                      | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 | Inicialização do repositório                         |  ✓  |     |     |     |     |     |     |     |     |     |
-| Estudar tecnologias escolhidas                       |     |  ✓  |  ■  |  ■  |  ■  |  ■  |     |     |     |     |
+| Estudar tecnologias escolhidas                       |     |  ✓  |  ✓  |  ✓ |  ○  |  ■  |     |     |     |     |
 | Elaborar diagrama ER                                 |     |  ✓  |     |     |     |     |     |     |     |     |
-| Elaborar fluxo de telas                              |     |     |  ■  |  ■  |     |     |     |     |     |     |
-| Elaborar interface gráfica                           |     |     |     |  ■  |  ■  |     |     |     |     |     |
-| Implementar CRUD de animais                          |     |  ○  |  ○   |     |     |     |     |     |     |     |
-| Implementar CRUD de usuários                         |     |     |  ■   |     |     |     |     |     |     |     |
-| Implementar sistema de login autenticado             |     |     |  ■  |     |     |     |     |     |     |     |
+| Elaborar fluxo de telas                              |     |     |     |     |  ○   |     |     |     |     |     |
+| Elaborar interface gráfica                           |     |     |     |  ✓  |  ■  |  ■  |     |     |     |     |
+| Implementar CRUD de animais                          |     |  ✓  |  ✓   |  ✓   |     |     |     |     |     |     |
+| Implementar CRUD de usuários                         |     |     |  ✓   |     |     |     |     |     |     |     |
+| Implementar sistema de login autenticado             |     |     |  ✓  |     |     |     |     |     |     |     |
 | Implementar sistema de comunicação intra-usuários    |     |     |     |     |     |  ■  |     |     |     |     |
 | Implementar filtros de busca                         |     |     |     |     |     |     |  ■  |     |     |     |
 | Implementar espaço de divulgação de eventos e feiras |     |     |     |     |     |     |     |  ■  |     |     |
@@ -140,3 +140,4 @@ Legenda:
 ✓ - Tarefa concluida  
 ○ - Tarefa em andamento  
 ■ - Tarefa a ser desenvolvida
+x - Tarefa em atraso
