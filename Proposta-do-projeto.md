@@ -51,18 +51,18 @@ Segue abaixo a lista de requisitos do sistema.
 * Editar animal
 * Deletar animal  
 
-**RF003** - Manifestar interesse em um animal cadastrado  
-* O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual adicionará o interessado na listagem de interesse. Esta listagem será acessível apenas para o usuário que cadastrou o animal em questão.
+**RF003** - Realizar pedido de adoção de um animal cadastrado  
+* O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual criará um pedido de adoção que será endereçado ao dono do animal em questão. Tal solicitação poderá apenas ser aceita e vista pelo usuário autor do cadastro do animal.
 
-**RF004** - Gerenciar feiras de adoção  
-**RF005** - Registrar denúncia 
+**RF004** - Gerenciar eventos (apenas ONG)
+**RF005** - Registrar denúncia (apenas pessoas)
 * O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural. 
 
 **RF006** - Possibilitar troca de mensagens entre usuários    
  * Trata-se de um sistema de mensagem com caixa de entrada. 
   
 **RF007** - Conectividade com _internet_  
-**RF008** - Gerar estatísticas  
+**RF008** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
 *  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pelo aplicativo.
 
 ## Requisitos Não Funcionais (RNF)
@@ -73,7 +73,7 @@ Segue abaixo a lista de requisitos do sistema.
 **RNF004** - Uso de _frameworks_ React.js e React Native   
 **RNF005** - Possibilidade de cadastro autenticado com API do Facebook  
 **RNF006** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
-**RNF007** - Possibilitar ao usuário fazer _upload_ de fotos no mural
+**RNF007** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias
 
 # Sistemas semelhantes
 Para fins de estudos, foram identificados dois sistemas semelhantes nas lojas Google Play e Apple Store. Abaixo, uma pequena descrição dos mesmos.
