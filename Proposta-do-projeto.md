@@ -104,7 +104,7 @@ A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para c
 ![](https://i.imgur.com/uHUW5PY.jpg)
 
 ## Proposta de diagrama ER
-![](https://i.imgur.com/AVbqOiK.png)
+![](https://i.imgur.com/zKuNDb5.png)
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
