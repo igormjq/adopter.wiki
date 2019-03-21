@@ -93,25 +93,20 @@ Esse sistema se trata de uma aplicação _mobile_ para publicação de animais p
 Link: http://adotepets.com/
 
 # Diagramas de Caso de Uso
-A proposta da aplicação é dividir-se em dois aplicativos: um exclusivo para consulta e outro para gerenciamento (alimentar o conteúdo da API).
+A proposta da aplicação é uma aplicação exclusiva para consulta de animais disponíveis para adoção e eventos relacionados à causa animal por intermédio de dois perfis de usuário: instituição e pessoa. Abaixo, proposta de diagrama de casos de uso.  
 
-## Aplicativo de consulta
-
-![](https://i.imgur.com/IDttgqp.png)
-
-## Aplicativo de gerenciamento
-
-![](https://i.imgur.com/uHUW5PY.jpg)
+![](https://i.imgur.com/ruekfHM.jpg)
 
 ## Proposta de diagrama ER
-![](https://i.imgur.com/zKuNDb5.png)
+Abaixo proposta de diagrama entidade-relacionamento.  
+![](https://i.imgur.com/hcKiHjL.png)
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 * Node.js - _Engine_ para interpretar código Javascript para utilização no _back-end_
 * Express.js - _framework_ para Node.js
 * React Native - _framework_ para elaboração de aplicativos híbridos utilizando Javascript
-* MongoDB - Banco de dados não-relacional orientado a documentos JSON
+* MongoDB - Banco de dados não-relacional orientado a documentos BSON
 
 # Cronograma
 
