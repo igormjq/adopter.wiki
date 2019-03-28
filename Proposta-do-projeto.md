@@ -115,21 +115,21 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 
 |                                             	| Mar 	| Abr 	| Mai 	| Jun 	| Jul 	|
 |---------------------------------------------	|-----	|-----	|-----	|-----	|-----	|
-| Estudar tecnologias escolhidas              	|  🔴  	|  ⭕️  	|  ⭕️  	|  ⭕️  	|     	|
-| Elaborar diagrama ER                        	|  🔴  	|     	|     	|     	|     	|
-| Elaborar prototipação das telas             	|  ⭕️  	|  ⭕️  	|     	|     	|     	|
-| [Front-end] Elaborar interface gráfica      	|     	|  ⭕️  	|  ⚫️  	| ⚫️   	|     	|
-| [Back-end] Implementar CRUD de animais      	|  🔴  	|     	|     	|     	|     	|
-| [Back-end] Implementar CRUD de usuários     	|  🔴  	|     	|     	|     	|     	|
-| [Back-end] Implementar CRUD de denúncias    	|  🔴  	|     	|     	|     	|     	|
-| [Back-end] Implementar CRUD de eventos      	|  🔴  	|     	|     	|     	|     	|
-| [Back-end] Implementar autenticação         	|     	|  ⭕️  	|     	|     	|     	|
-| [Back-end] Implementar sistema de mensagens 	|     	|     	|  ⚫️  	|     	|     	|
+| Estudar tecnologias escolhidas              	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|     	|
+| Elaborar diagrama ER                        	|  ✅  	|     	|     	|     	|     	|
+| Elaborar prototipação das telas             	|  🚧  	|  🚧  	|     	|     	|     	|
+| [Front-end] Elaborar interface gráfica      	|     	|  🚧  	|  🔜  	| 🔜   	|     	|
+| [Back-end] Implementar CRUD de animais      	|  ✅  	|     	|     	|     	|     	|
+| [Back-end] Implementar CRUD de usuários     	|  ✅  	|     	|     	|     	|     	|
+| [Back-end] Implementar CRUD de denúncias    	|  ✅  	|     	|     	|     	|     	|
+| [Back-end] Implementar CRUD de eventos      	|  ✅  	|     	|     	|     	|     	|
+| [Back-end] Implementar autenticação         	|     	|  🚧  	|     	|     	|     	|
+| [Back-end] Implementar sistema de mensagens 	|     	|     	|  🔜  	|     	|     	|
 | Deploy                                      	|     	|     	|     	|  🔴  	|     	|
-| Testar funcionalidades                      	|  🔴  	|  ⭕️  	|  ⚫️  	|  ⚫️  	|  ⚫️  	|
-| Escrever artigo                             	|  ⭕️  	|  ⭕️  	|  ⭕️  	|  ⭕️  	|  ⭕️  	|
+| Testar funcionalidades                      	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
+| Escrever artigo                             	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
 
 Legenda:  
-🔴 - Tarefa concluida  
-⭕️ - Tarefa em andamento  
-⚫️  - Tarefa a ser desenvolvida
+✅ - Tarefa concluída  
+🚧  - Tarefa em andamento  
+🔜  - Tarefa a ser desenvolvida
