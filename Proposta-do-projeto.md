@@ -26,8 +26,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Objetivos Específicos
 
-* Estudar a utilização do _framework_ React.js
-* Estudar a utilização da biblioteca de desenvolvimento _mobile_ híbrido React Native
+* Estudar a utilização do _framework_ Vue.js
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
@@ -70,7 +69,7 @@ Segue abaixo a lista de requisitos do sistema.
 **RNF001** - Autenticar _login_ via _web token_    
 **RNF002** - Cadastrar apenas cães e gatos entre os animais  
 **RNF003** - Compatibilidade com sistemas Android e iOS  
-**RNF004** - Uso de _frameworks_ React.js e React Native   
+**RNF004** - Uso de _framework_ Vue.js 
 **RNF005** - Possibilidade de cadastro autenticado com API do Facebook  
 **RNF006** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
 **RNF007** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias
@@ -105,8 +104,9 @@ Abaixo proposta de diagrama entidade-relacionamento.
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 * Node.js - _Engine_ para interpretar código Javascript para utilização no _back-end_
 * Express.js - _framework_ para Node.js
-* React Native - _framework_ para elaboração de aplicativos híbridos utilizando Javascript
-* MongoDB - Banco de dados não-relacional orientado a documentos BSON
+* Vue.js - _framework_ para elaboração de aplicações _web_ com base em Javascript
+* MySQL - Banco de dados relacional
+* GraphQL - Linguagem de consulta de dados
 
 # Cronograma
 
