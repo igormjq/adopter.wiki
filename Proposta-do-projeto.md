@@ -125,7 +125,7 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 | [Back-end] Implementar CRUD de eventos      	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar autenticação         	|     	|  🚧  	|     	|     	|     	|
 | [Back-end] Implementar sistema de mensagens 	|     	|     	|  🔜  	|     	|     	|
-| Deploy                                      	|     	|     	|     	|  🔴  	|     	|
+| Deploy                                      	|     	|     	|     	|  🔜  	|     	|
 | Testar funcionalidades                      	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
 | Escrever artigo                             	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
 
