@@ -107,7 +107,7 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 * Vue.js - _framework_ para elaboração de aplicações _web_ com base em Javascript
 * MySQL - Banco de dados relacional
 * GraphQL - Linguagem de consulta de dados
-* Docker - Ferramenta para agrupar pacotes de software em _containers_ 
+* Docker 🐳 - Ferramenta para agrupar pacotes de software em _containers_ 
 
 # Cronograma
 
