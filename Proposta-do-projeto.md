@@ -113,27 +113,23 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 
 Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 
-|                                                      | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
-|------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Inicialização do repositório                         |  ✓  |     |     |     |     |     |     |     |     |     |
-| Estudar tecnologias escolhidas                       |     |  ✓  |  ✓  |  ✓ |  ○  |  ■  |     |     |     |     |
-| Elaborar diagrama ER                                 |     |  ✓  |     |     |     |     |     |     |     |     |
-| Elaborar fluxo de telas                              |     |     |     |     |  ○   |     |     |     |     |     |
-| Elaborar interface gráfica                           |     |     |     |  ✓  |  ○  |  ■  |  ■  |     |     |     |
-| Implementar CRUD de animais                          |     |  ✓  |  ✓   |  ✓   |     |     |     |     |     |     |
-| Implementar CRUD de usuários                         |     |     |  ✓   |     |     |     |     |     |     |     |
-| Implementar sistema de login autenticado             |     |     |  ✓  |     |     |     |     |     |     |     |
-| Implementar sistema de comunicação intra-usuários    |     |     |     |     |     |  ■  |     |     |     |     |
-| Implementar filtros de busca                         |     |     |     |     |     |     |  ■  |     |     |     |
-| Implementar espaço de divulgação de eventos e feiras |     |     |     |     |     |     |     |  ■  |     |     |
-| Implementar espaço para denúncias                    |     |     |     |     |     |     |     |  ■  |     |     |
-| Hospedar sistema em servidor em nuvem                |     |     |     |  ✓  |     |     |     |     |     |     |
-| Testar funcionalidades                               |     |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |  ■  |
-| Elaborar relatório                                   |     |  ○  |  ■  |  ■  |    |   |   |   |   |   |
-
+|                                             	| Mar 	| Abr 	| Mai 	| Jun 	| Jul 	|
+|---------------------------------------------	|-----	|-----	|-----	|-----	|-----	|
+| Estudar tecnologias escolhidas              	|  🔴  	|  ⭕️  	|  ⭕️  	|  ⭕️  	|     	|
+| Elaborar diagrama ER                        	|  🔴  	|     	|     	|     	|     	|
+| Elaborar prototipação das telas             	|  ⭕️  	|  ⭕️  	|     	|     	|     	|
+| [Front-end] Elaborar interface gráfica      	|     	|  ⭕️  	|  ⚫️  	| ⚫️   	|     	|
+| [Back-end] Implementar CRUD de animais      	|  🔴  	|     	|     	|     	|     	|
+| [Back-end] Implementar CRUD de usuários     	|  🔴  	|     	|     	|     	|     	|
+| [Back-end] Implementar CRUD de denúncias    	|  🔴  	|     	|     	|     	|     	|
+| [Back-end] Implementar CRUD de eventos      	|  🔴  	|     	|     	|     	|     	|
+| [Back-end] Implementar autenticação         	|     	|  ⭕️  	|     	|     	|     	|
+| [Back-end] Implementar sistema de mensagens 	|     	|     	|  ⚫️  	|     	|     	|
+| Deploy                                      	|     	|     	|     	|  🔴  	|     	|
+| Testar funcionalidades                      	|  🔴  	|  ⭕️  	|  ⚫️  	|  ⚫️  	|  ⚫️  	|
+| Escrever artigo                             	|  ⭕️  	|  ⭕️  	|  ⭕️  	|  ⭕️  	|  ⭕️  	|
 
 Legenda:  
-✓ - Tarefa concluida  
-○ - Tarefa em andamento  
-■ - Tarefa a ser desenvolvida
-x - Tarefa em atraso
+🔴 - Tarefa concluida  
+⭕️ - Tarefa em andamento  
+⚫️  - Tarefa a ser desenvolvida
