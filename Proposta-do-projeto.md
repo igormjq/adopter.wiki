@@ -77,20 +77,6 @@ Segue abaixo a lista de requisitos do sistema.
 # Sistemas semelhantes
 Para fins de estudos, foram identificados dois sistemas semelhantes nas lojas Google Play e Apple Store. Abaixo, uma pequena descrição dos mesmos.
 
-## Adopets
-Trata-se de um sistema _web_, utilizado nos Estados Unidos, para auxiliar abrigos e instituições a cadastrar animais para adoção.
-
-### Qual o diferencial em relação ao Adopter?
-O sistema Adopets tem seu foco em instituições adotantes, não possibilitando ao usuário comum de cadastrar animais. Isso limita a participação das pessoas na rede, as quais muitas vezes encontram um animal e querem disponibilizar para adoção. 
-Além disso, uma gama maior de animais é disponibilizada no Adopets, como coelhos, pássaros, etc enquanto o foco do Adopter é apenas cães e gatos. Isso devido ao panorama no Brasil ser muito diferente dos EUA, pois a questão do abandono nos países subdesenvolvidos é maior que a de países desenvolvidos.
-
-Link: https://www.adopets.org/
-
-## Adote Pets
-Esse sistema se trata de uma aplicação _mobile_ para publicação de animais para adoção. Foi analisado uma grande quantidade de _reviews_ negativos em relação a essa plataforma.
-
-Link: http://adotepets.com/
-
 # Diagramas de Caso de Uso
 A proposta da aplicação é uma aplicação exclusiva para consulta de animais disponíveis para adoção e eventos relacionados à causa animal por intermédio de dois perfis de usuário: instituição e pessoa. Abaixo, proposta de diagrama de casos de uso.  
 
