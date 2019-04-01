@@ -1,4 +1,4 @@
-![](https://github.com/javielrezende/ajudequemajuda/raw/master/arquivos/logo_senac.png)  
+![](https://i.imgur.com/vEs9IW8.jpg)
 
 ***
 
