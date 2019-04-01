@@ -54,6 +54,7 @@ Segue abaixo a lista de requisitos do sistema.
 * O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual criará um pedido de adoção que será endereçado ao dono do animal em questão. Tal solicitação poderá apenas ser aceita e vista pelo usuário autor do cadastro do animal.
 
 **RF004** - Gerenciar eventos (apenas ONG)
+
 **RF005** - Registrar denúncia (apenas pessoas)
 * O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural. 
 
