@@ -5,7 +5,7 @@
 **Orientando**: Igor Marini Jaekel Quevedo  
 **Orientador**: Prof. Me. Angelo Gonçalves da Luz
 
-![](https://i.imgur.com/rzhW7B3.png)
+![](https://i.imgur.com/FmLE7z9.png)
 
 
 # Motivação e Justificativa
