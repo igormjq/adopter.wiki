@@ -140,5 +140,5 @@ Legenda:
 ✅ - Tarefa concluída  
 🚧  - Tarefa em andamento  
 🔜  - Tarefa a ser desenvolvida  
-:sos: - Incerteza / Alerta
+:sos: - Incerteza / Alerta  
 :new: - Novidade  
