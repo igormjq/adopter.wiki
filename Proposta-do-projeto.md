@@ -113,7 +113,7 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 |:------------:	|:-------------------------------------------------------------------------------------:	|
 |    **Docker**	| Plataforma para administração e criação de ambientes isolados baseado em _containers_ :new:	|
 |     **MySQL**    	| Sistema de gerenciamento de banco de dados SQL                                        	|
-|     **Redis**    	| Banco de dados em memória para cacheamento de dados        :new:                           	|
+|     **Redis**    	| Banco de dados em memória para cacheamento de dados        :new: :sos:                        	|
 |    **Heroku**    	| Plataforma em nuvem como serviço (PaaS) para hospedagem de aplicações                 	|
 
 # Cronograma
@@ -139,6 +139,6 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 Legenda:  
 ✅ - Tarefa concluída  
 🚧  - Tarefa em andamento  
-🔜  - Tarefa a ser desenvolvida
-:sos: - Incerteza
-:new: - Nova funcionalidade
+🔜  - Tarefa a ser desenvolvida  
+:sos: - Incerteza / Alerta
+:new: - Novidade  
