@@ -27,6 +27,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 ## Objetivos Específicos
 
 * Estudar a utilização do _framework_ Vue.js :new:
+* Estudar utilização de _containers_ para estrutura da aplicação :new:
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
@@ -88,12 +89,32 @@ Abaixo proposta de diagrama entidade-relacionamento.
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
-* Node.js - _Engine_ para interpretar código Javascript para utilização no _back-end_
-* Express.js - _framework_ para Node.js
-* Vue.js - _framework_ para elaboração de aplicações _web_ com base em Javascript
-* MySQL - Banco de dados relacional
-* GraphQL - Linguagem de consulta de dados :new:
-* Docker 🐳 - Ferramenta para agrupar pacotes de software em _containers_ :new:
+
+## Front-end
+
+|   Tecnologia  	|                             Finalidade                            	|
+|:-------------:	|:-----------------------------------------------------------------:	|
+|     **Vue.js**    	| _Framework_ para elaboração de _interfaces_ para aplicações _web_ :new:	|
+| **Apollo Client**	| Camada de comunicação com _APIs_ GraphQL pelo lado cliente  :new:      	|
+|      **Sass**     	| Pré-processador de CSS                                            	|
+
+## Back-end
+
+|  Tecnologia  	|                                                        Finalidade                                                       	|
+|:------------:	|:-----------------------------------------------------------------------------------------------------------------------:	|
+|    **Node.js**   	| Plataforma assíncrona baseada em eventos para interpretação de Javascript no lado servidor                              	|
+|  **Express.js**  	| _Framework_ para Node.js baseado em arquitetura de pilhas de _middlewares_                                              	|
+| **GraphQL**	| Linguagem de consulta para _APIs_ baseada em estrutura de grafos :new:                                                     	|
+|   **Prisma.io**  	| Camada adicionada entre o servidor e _API_ GraphQL para otimizar consultas e mapear relacionamento entre recursos (ORM) :new:	|
+
+## Infraestrutura
+
+|  Tecnologia  	|                                       Finalidade                                      	|
+|:------------:	|:-------------------------------------------------------------------------------------:	|
+|    **Docker**	| Plataforma para administração e criação de ambientes isolados baseado em _containers_ :new:	|
+|     **MySQL**    	| Sistema de gerenciamento de banco de dados SQL                                        	|
+|     **Redis**    	| Banco de dados em memória para cacheamento de dados        :new:                           	|
+|    **Heroku**    	| Plataforma em nuvem como serviço (PaaS) para hospedagem de aplicações                 	|
 
 # Cronograma
 
@@ -120,4 +141,4 @@ Legenda:
 🚧  - Tarefa em andamento  
 🔜  - Tarefa a ser desenvolvida
 :sos: - Incerteza
-:new: - Nova _feature_
+:new: - Nova funcionalidade
