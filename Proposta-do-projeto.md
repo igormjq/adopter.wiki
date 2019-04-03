@@ -26,7 +26,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Objetivos Específicos
 
-* Estudar a utilização do _framework_ Vue.js
+* Estudar a utilização do _framework_ Vue.js :new:
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
@@ -50,7 +50,7 @@ Segue abaixo a lista de requisitos do sistema.
 * Editar animal
 * Deletar animal  
 
-**RF003** - Realizar pedido de adoção de um animal cadastrado  
+**RF003** - Realizar pedido de adoção de um animal cadastrado  :new:
 * O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual criará um pedido de adoção que será endereçado ao dono do animal em questão. Tal solicitação poderá apenas ser aceita e vista pelo usuário autor do cadastro do animal.
 
 **RF004** - Gerenciar eventos (apenas ONG)
@@ -58,11 +58,10 @@ Segue abaixo a lista de requisitos do sistema.
 **RF005** - Registrar denúncia (apenas pessoas)
 * O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural. 
 
-**RF006** - Possibilitar troca de mensagens entre usuários    
+**RF006** - Possibilitar troca de mensagens entre usuários  :sos:
  * Trata-se de um sistema de mensagem com caixa de entrada. 
   
-**RF007** - Conectividade com _internet_  
-**RF008** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
+**RF007** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
 *  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pelo aplicativo.
 
 ## Requisitos Não Funcionais (RNF)
@@ -93,8 +92,8 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 * Express.js - _framework_ para Node.js
 * Vue.js - _framework_ para elaboração de aplicações _web_ com base em Javascript
 * MySQL - Banco de dados relacional
-* GraphQL - Linguagem de consulta de dados
-* Docker 🐳 - Ferramenta para agrupar pacotes de software em _containers_ 
+* GraphQL - Linguagem de consulta de dados :new:
+* Docker 🐳 - Ferramenta para agrupar pacotes de software em _containers_ :new:
 
 # Cronograma
 
@@ -120,3 +119,5 @@ Legenda:
 ✅ - Tarefa concluída  
 🚧  - Tarefa em andamento  
 🔜  - Tarefa a ser desenvolvida
+:sos: - Incerteza
+:new: - Nova _feature_
