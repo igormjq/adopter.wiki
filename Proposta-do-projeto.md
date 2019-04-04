@@ -132,7 +132,7 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 |     **MySQL**    	| Sistema de gerenciamento de banco de dados SQL                                        	|
 |     **Redis**    	| Banco de dados em memória para cacheamento de dados        :new: :sos:                        	|
 |    **Heroku**    	| Plataforma em nuvem como serviço (PaaS) para hospedagem de aplicações                 	
-| **Google Firebase**   | Plataforma da Google para, neste projeto, armazenamento de arquivos  
+| **Firebase**   | Plataforma da Google para, neste projeto, armazenamento de arquivos  :new:
 
 # Cronograma
 
