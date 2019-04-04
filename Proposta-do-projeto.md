@@ -28,6 +28,7 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 * Estudar a utilização do _framework_ Vue.js :new:
 * Estudar utilização de _containers_ para estrutura da aplicação :new:
+* Estudar implementação de banco de _cache_ :new: :sos:  
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
@@ -69,14 +70,30 @@ Segue abaixo a lista de requisitos do sistema.
 
 **RNF001** - Autenticar _login_ via _web token_    
 **RNF002** - Cadastrar apenas cães e gatos entre os animais  
-**RNF003** - Compatibilidade com sistemas Android e iOS  
-**RNF004** - Uso de _framework_ Vue.js   
-**RNF005** - Possibilidade de cadastro autenticado com API do Facebook  
-**RNF006** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
-**RNF007** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias
+**RNF003** - Uso de _framework_ Vue.js   
+**RNF004** - Possibilidade de cadastro autenticado com API do Facebook  
+**RNF005** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
+**RNF006** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias :sos:
 
 # Sistemas semelhantes
 Para fins de estudos, foram identificados dois sistemas semelhantes nas lojas Google Play e Apple Store. Abaixo, uma pequena descrição dos mesmos.
+
+## Amigo Não Se Compra  
+Trata-se de um _site_ em que ONGs e protetores de todo o Brasil podem divulgar cães e gatos para adoção. ONG's ou protetores fazem cadastro gratuitamente e podem publicar animais detalhadamente. Assim, usuários comuns interessados em ter um novo bichinho vão entrar no _site_ e fazer buscas conforme características.  
+
+[Link](https://www.amigonaosecompra.com.br/)
+
+## Tabela comparativa
+
+|     **Funcionalidade**     	| **Amigo Não se Compra** 	| **Adopter** 	|
+|:--------------------------:	|:-------------------------:	|:-------------:	|
+| Gerenciamento de animais   	|            ✅            	|      ✅      	|
+| Fotos                      	|            ✅            	|      ✅      	|
+| Blog exclusivo             	|            ✅            	|      ❌      	|
+| Mural de denúncias         	|            ❌            	|      ✅      	|
+| Mural de eventos           	|            ❌            	|      ✅      	|
+| Comunicação intra-usuários 	|            ❌            	|      ✅      	|
+
 
 # Diagramas de Caso de Uso
 A proposta da aplicação é uma aplicação exclusiva para consulta de animais disponíveis para adoção e eventos relacionados à causa animal por intermédio de dois perfis de usuário: instituição e pessoa. Abaixo, proposta de diagrama de casos de uso.  
@@ -114,7 +131,8 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 |    **Docker**	| Plataforma para administração e criação de ambientes isolados baseado em _containers_ :new:	|
 |     **MySQL**    	| Sistema de gerenciamento de banco de dados SQL                                        	|
 |     **Redis**    	| Banco de dados em memória para cacheamento de dados        :new: :sos:                        	|
-|    **Heroku**    	| Plataforma em nuvem como serviço (PaaS) para hospedagem de aplicações                 	|
+|    **Heroku**    	| Plataforma em nuvem como serviço (PaaS) para hospedagem de aplicações                 	
+| **Google Firebase**   | Plataforma da Google para, neste projeto, armazenamento de arquivos  
 
 # Cronograma
 
