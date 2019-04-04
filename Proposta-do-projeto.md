@@ -102,7 +102,7 @@ A proposta da aplicação é uma aplicação exclusiva para consulta de animais 
 
 ## Proposta de diagrama ER
 Abaixo proposta de diagrama entidade-relacionamento.  
-![](https://i.imgur.com/25dp11t.png)
+![](https://i.imgur.com/mBm8UEV.png)
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
