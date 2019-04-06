@@ -164,8 +164,8 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 * Anexar um _blog_ acoplado ao site
 
 # Links úteis
-*  [Artigo](https://www.overleaf.com/project/5c92bb8e9ad90e150b44a31c)
-*  [Proposta de prototipação das telas](https://www.figma.com/file/TQo0esoqNsRb7KriMCNtQw6P/Adopter?node-id=0%3A1)
+*  📝 [Artigo](https://www.overleaf.com/project/5c92bb8e9ad90e150b44a31c)
+*  🖥 [Proprosta de prototipação das telas](https://www.figma.com/file/TQo0esoqNsRb7KriMCNtQw6P/Adopter?node-id=0%3A1)
 
 Legenda:  
 ✅ - Tarefa concluída  
