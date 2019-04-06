@@ -167,7 +167,7 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 *  📝 [Artigo](https://www.overleaf.com/project/5c92bb8e9ad90e150b44a31c)
 *  🖥 [Proprosta de prototipação das telas](https://www.figma.com/file/TQo0esoqNsRb7KriMCNtQw6P/Adopter?node-id=0%3A1)
 
-Legenda:  
+Legendas:  
 ✅ - Tarefa concluída  
 🚧  - Tarefa em andamento  
 🔜  - Tarefa a ser desenvolvida  
