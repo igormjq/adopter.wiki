@@ -161,6 +161,7 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 * Formação de um time Adopter para trabalhar no projeto (design e front-end)
 * Angariar um grupo de protetores, organizações e instituições verdadeiras para testar a aplicação no seu dia-a-dia  
 * Tornar o projeto _open source_
+* Anexar um _blog_ acoplado ao site
 
 Legenda:  
 ✅ - Tarefa concluída  
