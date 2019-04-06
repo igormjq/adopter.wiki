@@ -83,7 +83,7 @@ Trata-se de um _site_ em que ONGs e protetores de todo o Brasil podem divulgar c
 
 [Link](https://www.amigonaosecompra.com.br/)
 
-## Tabela comparativa
+## Tabela comparativa :new:
 
 |     **Funcionalidade**     	| **Amigo Não se Compra** 	| **Adopter** 	|
 |:--------------------------:	|:-------------------------:	|:-------------:	|
@@ -94,6 +94,7 @@ Trata-se de um _site_ em que ONGs e protetores de todo o Brasil podem divulgar c
 | Mural de eventos           	|            ❌            	|      ✅      	|
 | Comunicação intra-usuários 	|            ❌            	|      ✅      	|
 
+**Obs.:** Adotado segundo recomendações da banca
 
 # Diagramas de Caso de Uso
 A proposta da aplicação é uma aplicação exclusiva para consulta de animais disponíveis para adoção e eventos relacionados à causa animal por intermédio de dois perfis de usuário: instituição e pessoa. Abaixo, proposta de diagrama de casos de uso.  
