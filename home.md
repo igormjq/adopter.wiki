@@ -61,16 +61,16 @@ Segue abaixo a lista de requisitos do sistema.
 * O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural. 
 
 **RF006** - Possibilitar troca de mensagens entre usuários  :sos:
- * Trata-se de um sistema de mensagem com caixa de entrada. 
+ * Trata-se de um sistema de mensagem com caixa de entrada e também comentários na sessão de detalhamento de animal.  
   
 **RF007** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
-*  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pelo aplicativo.
+*  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pela aplicação.  
 
 ## Requisitos Não Funcionais (RNF)
 
 **RNF001** - Autenticar _login_ via _web token_    
 **RNF002** - Cadastrar apenas cães e gatos entre os animais  
-**RNF003** - Uso de _framework_ Vue.js   
+**RNF003** - Uso de _framework_ Vue.js :new:
 **RNF004** - Possibilidade de cadastro autenticado com API do Facebook  
 **RNF005** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
 **RNF006** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias :sos:
@@ -102,7 +102,7 @@ A proposta da aplicação é uma aplicação exclusiva para consulta de animais 
 
 ## Proposta de diagrama ER
 Abaixo proposta de diagrama entidade-relacionamento.  
-![](https://i.imgur.com/mBm8UEV.png)
+![](https://i.imgur.com/NZwy9Pg.png)  
 
 # Tecnologias 
 Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
@@ -153,6 +153,13 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 | Deploy                                      	|     	|     	|     	|  🔜  	|     	|
 | Testar funcionalidades                      	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
 | Escrever artigo                             	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
+
+
+# Projeções futuras
+* Retorno da ideia inicial de separar em aplicações _mobile_ para instituições e usuários comuns  
+* Formação de um time Adopter para trabalhar no projeto (design e front-end)
+* Angariar um grupo de protetores, organizações e instituições verdadeiras para testar a aplicação no seu dia-a-dia  
+* Tornar o projeto _open source_
 
 Legenda:  
 ✅ - Tarefa concluída  
