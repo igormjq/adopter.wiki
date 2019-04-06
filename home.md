@@ -70,7 +70,7 @@ Segue abaixo a lista de requisitos do sistema.
 
 **RNF001** - Autenticar _login_ via _web token_    
 **RNF002** - Cadastrar apenas cães e gatos entre os animais  
-**RNF003** - Uso de _framework_ Vue.js :new:
+**RNF003** - Uso de _framework_ Vue.js :new:  
 **RNF004** - Possibilidade de cadastro autenticado com API do Facebook  
 **RNF005** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
 **RNF006** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias :sos:
