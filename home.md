@@ -10,7 +10,7 @@
 
 # Motivação e Justificativa
 
-O abandono de animais se trata de um problema generalizado em centros urbanos no Brasil. Além de fazer parte de um problema urbano, esse fenômeno causa também problemas de saúde pública. A fim de contornar esses efeitos, e também amenizar o sofrimento animal, diversos setores da sociedade civil, organizações governamentais (OG's) e não-governamentais (ONG's) buscam promover ações para adoção consciente de animais em situação de abandono. 
+O abandono de animais se trata de um problema generalizado em centros urbanos no Brasil. Além de fazer parte de um problema urbano, esse fenômeno causa também problemas de saúde pública. A fim de contornar esses efeitos, e amenizar o sofrimento animal, diversos setores da sociedade civil, organizações governamentais (OG's) e não-governamentais (ONG's) buscam promover ações para adoção consciente de animais em situação de abandono. 
 
 Apesar do esforço, os meios utilizados para atingir tal objetivo ainda se baseiam na informalidade ou métodos convencionais pouco efetivos. Mesmo quando apoiados por meios tecnológicos - como grupos de WhatsApp e Facebook - se carece de uma plataforma totalmente focada à causa na região. 
 
