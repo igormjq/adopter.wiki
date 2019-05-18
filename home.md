@@ -151,7 +151,7 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 | [Back-end] Implementar autenticação         	|     	|  ✅  	|     	|     	|     	|
 | [Back-end] Implementar sistema de mensagens 	|     	|     	|  ❗️  	|     	|     	|
 | Deploy                                      	|     	|     	|     	|  🔜  	|     	|
-| Testar funcionalidades                      	|  ✅  	|  ❗️  	|  🔜  	|  🔜  	|  🔜  	|
+| Testar funcionalidades                      	|  ✅  	|  ❗️  	|  ❗️  	|  🔜  	|  🔜  	|
 | Escrever artigo                             	|  ✅  	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|
 
 
