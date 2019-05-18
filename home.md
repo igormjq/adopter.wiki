@@ -26,9 +26,9 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 ## Objetivos Específicos
 
-* Estudar a utilização do _framework_ Vue.js :new:
-* Estudar utilização de _containers_ para estrutura da aplicação :new:
-* Estudar implementação de banco de _cache_ :new: :sos:  
+* Estudar a utilização do _framework_ Vue.js  
+* Estudar utilização de _containers_ para estrutura da aplicação  
+* Estudar implementação de banco de _cache_ :sos:  
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
@@ -70,8 +70,8 @@ Segue abaixo a lista de requisitos do sistema.
 
 **RNF001** - Autenticar _login_ via _web token_    
 **RNF002** - Cadastrar apenas cães e gatos entre os animais  
-**RNF003** - Uso de _framework_ Vue.js :new:  
-**RNF004** - Possibilidade de cadastro autenticado com API do Facebook  
+**RNF003** - Uso de _framework_ Vue.js  
+**RNF004** - Possibilidade de cadastro autenticado com API do Facebook :SOS:
 **RNF005** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
 **RNF006** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias :sos:
 
@@ -112,8 +112,8 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 
 |   Tecnologia  	|                             Finalidade                            	|
 |:-------------:	|:-----------------------------------------------------------------:	|
-|     **Vue.js**    	| _Framework_ para elaboração de _interfaces_ para aplicações _web_ :new:	|
-| **Apollo Client**	| Camada de comunicação com _APIs_ GraphQL pelo lado cliente  :new:      	|
+|     **Vue.js**    	| _Framework_ para elaboração de _interfaces_ para aplicações _web_	|
+| **Apollo Client**	| Camada de comunicação com _APIs_ GraphQL pelo lado cliente      	|
 |      **Sass**     	| Pré-processador de CSS                                            	|
 
 ## Back-end
@@ -129,11 +129,10 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 
 |  Tecnologia  	|                                       Finalidade                                      	|
 |:------------:	|:-------------------------------------------------------------------------------------:	|
-|    **Docker**	| Plataforma para administração e criação de ambientes isolados baseado em _containers_ :new:	|
-|     **MySQL**    	| Sistema de gerenciamento de banco de dados SQL                                        	|
-|     **Redis**    	| Banco de dados em memória para cacheamento de dados        :new: :sos:                        	|
+|    **Docker**	| Plataforma para administração e criação de ambientes isolados baseado em _containers_	|
+|     **MySQL**    	| Sistema de gerenciamento de banco de dados SQL                                        	|                       	|
 |    **Heroku**    	| Plataforma em nuvem como serviço (PaaS) para hospedagem de aplicações                 	
-| **Firebase**   | Plataforma da Google para, neste projeto, armazenamento de arquivos  :new:
+| **Firebase**   | Plataforma da Google para, neste projeto, armazenamento de arquivos
 
 # Cronograma
 
@@ -141,19 +140,19 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 
 |                                             	| Mar 	| Abr 	| Mai 	| Jun 	| Jul 	|
 |---------------------------------------------	|-----	|-----	|-----	|-----	|-----	|
-| Estudar tecnologias escolhidas              	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|     	|
+| Estudar tecnologias escolhidas              	|  ✅  	|  ✅  	|  🚧  	|  🔜  	|     	|
 | Elaborar diagrama ER                        	|  ✅  	|     	|     	|     	|     	|
-| Elaborar prototipação das telas             	|  🚧  	|  🚧  	|     	|     	|     	|
-| [Front-end] Elaborar interface gráfica      	|     	|  🚧  	|  🔜  	| 🔜   	|     	|
+| Elaborar prototipação das telas             	|  ✅  	|  ✅  	|     	|     	|     	|
+| [Front-end] Elaborar interface gráfica      	|     	|  ✅  	|  🚧   	| 🔜   	|     	|
 | [Back-end] Implementar CRUD de animais      	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar CRUD de usuários     	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar CRUD de denúncias    	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar CRUD de eventos      	|  ✅  	|     	|     	|     	|     	|
-| [Back-end] Implementar autenticação         	|     	|  🚧  	|     	|     	|     	|
-| [Back-end] Implementar sistema de mensagens 	|     	|     	|  🔜  	|     	|     	|
+| [Back-end] Implementar autenticação         	|     	|  ✅  	|     	|     	|     	|
+| [Back-end] Implementar sistema de mensagens 	|     	|     	|  ❗️  	|     	|     	|
 | Deploy                                      	|     	|     	|     	|  🔜  	|     	|
-| Testar funcionalidades                      	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
-| Escrever artigo                             	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|  🔜  	|
+| Testar funcionalidades                      	|  ✅  	|  ❗️  	|  🔜  	|  🔜  	|  🔜  	|
+| Escrever artigo                             	|  ✅  	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|
 
 
 # Projeções futuras
@@ -165,11 +164,12 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 
 # Links úteis
 *  📝 [Artigo](https://www.overleaf.com/project/5c92bb8e9ad90e150b44a31c)
-*  🖥 [Proprosta de prototipação das telas](https://www.figma.com/file/TQo0esoqNsRb7KriMCNtQw6P/Adopter?node-id=0%3A1)
+*  🖥 [Proposta de prototipação das telas](https://www.figma.com/file/TQo0esoqNsRb7KriMCNtQw6P/Adopter?node-id=0%3A1)
 
 Legendas:  
 ✅ - Tarefa concluída  
 🚧  - Tarefa em andamento  
 🔜  - Tarefa a ser desenvolvida  
+❗️  - Tarefa atrasada
 :sos: - Incerteza / Alerta  
 :new: - Novidade  
