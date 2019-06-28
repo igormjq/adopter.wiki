@@ -52,19 +52,28 @@ Segue abaixo a lista de requisitos do sistema.
 * Editar animal
 * Deletar animal  
 
-**RF003** - Realizar pedido de adoção de um animal cadastrado  :new:
+**RF003** - Realizar pedido de adoção de um animal cadastrado
 * O usuário que estiver navegando poderá visitar o perfil do animal e clicar em um botão, o qual criará um pedido de adoção que será endereçado ao dono do animal em questão. Tal solicitação poderá apenas ser aceita e vista pelo usuário autor do cadastro do animal.
 
 **RF004** - Gerenciar eventos (apenas ONG)
 
-**RF005** - Registrar denúncia (apenas pessoas)
-* O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural. 
+**RF005** - Postar denúncia (apenas pessoas)
+* O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural.
 
-**RF006** - Possibilitar troca de mensagens entre usuários  :sos:
+**RF006** - Postar animais achados perdidos
+* O usuário poderá registrar utilizar o mural para criar uma postagem de contéudo referente a um animal achados e perdidos.
+
+**RF007** - Possibilitar troca de mensagens entre usuários  :sos:
  * Trata-se de um sistema de mensagem com caixa de entrada e também comentários na sessão de detalhamento de animal.  
   
-**RF007** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
-*  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pela aplicação.  
+**RF008** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
+*  Possibilitar retorno estatístico para eventual divulgação de dados oficiais acerca de adoções realizadas pela aplicação.
+
+**RF009** - Compartilhamento de animais nas redes sociais
+*  O usuário poderá compartilhar seus animais favoritos nas redes sociais.
+
+**RF010** - Favoritar e desfavoritar animais
+*  Os animais cadastrados na plataforma devem ter possibilidade de serem favoritados e desfavoritados pelo usuário. Os animais favoritos do usuário devem aparecer listados em tela exclusiva.
 
 ## Requisitos Não Funcionais (RNF)
 
@@ -90,8 +99,7 @@ Trata-se de um _site_ em que ONGs e protetores de todo o Brasil podem divulgar c
 | Gerenciamento de animais   	|            ✅            	|      ✅      	|
 | Fotos                      	|            ✅            	|      ✅      	|
 | Blog exclusivo             	|            ✅            	|      ❌      	|
-| Mural de denúncias         	|            ❌            	|      ✅      	|
-| Mural de eventos           	|            ❌            	|      ✅      	|
+| Mural        	                |            ❌            	|      ✅      	|
 | Comunicação intra-usuários 	|            ❌            	|      ✅      	|
 
 **Obs.:** Adotado segundo recomendações da banca
