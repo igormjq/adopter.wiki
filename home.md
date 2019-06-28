@@ -82,6 +82,9 @@ Segue abaixo a lista de requisitos do sistema.
 **RNF003** - Uso de _framework_ Vue.js   
 **RNF004** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
 **RNF005** - Possibilitar ao usuário fazer _upload_ de imagens
+**RNF006** - Deverá utilizar a API do Google Maps
+**RNF007** - O sistema deve ser distribuído
+**RNF008** - Deverá utilizar serviço em nuvem para hospedagem da API em produção.
 
 # Sistemas semelhantes
 Para fins de estudos, foram identificados dois sistemas semelhantes nas lojas Google Play e Apple Store. Abaixo, uma pequena descrição dos mesmos.
