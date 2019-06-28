@@ -79,10 +79,9 @@ Segue abaixo a lista de requisitos do sistema.
 
 **RNF001** - Autenticar _login_ via _web token_    
 **RNF002** - Cadastrar apenas cães e gatos entre os animais  
-**RNF003** - Uso de _framework_ Vue.js  
-**RNF004** - Possibilidade de cadastro autenticado com API do Facebook :sos:  
-**RNF005** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
-**RNF006** - Possibilitar ao usuário fazer _upload_ de fotos no mural de denúncias :sos:
+**RNF003** - Uso de _framework_ Vue.js   
+**RNF004** - Estrutura _back-end_ desenvolvida em Javascript com Node.js  
+**RNF005** - Possibilitar ao usuário fazer _upload_ de imagens
 
 # Sistemas semelhantes
 Para fins de estudos, foram identificados dois sistemas semelhantes nas lojas Google Play e Apple Store. Abaixo, uma pequena descrição dos mesmos.
