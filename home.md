@@ -131,8 +131,8 @@ Segue a listagem de tecnologias escolhidas para a elaboração do projeto.
 |:------------:	|:-----------------------------------------------------------------------------------------------------------------------:	|
 |    **Node.js**   	| Plataforma assíncrona baseada em eventos para interpretação de Javascript no lado servidor                              	|
 |  **Express.js**  	| _Framework_ para Node.js baseado em arquitetura de pilhas de _middlewares_                                              	|
-| **GraphQL**	| Linguagem de consulta para _APIs_ baseada em estrutura de grafos :new:                                                     	|
-|   **Prisma.io**  	| Camada adicionada entre o servidor e _API_ GraphQL para otimizar consultas e mapear relacionamento entre recursos (ORM) :new:	|
+| **GraphQL**	| Linguagem de consulta para _APIs_ baseada em estrutura de grafos                                                     	|
+|   **Prisma.io**  	| Camada adicionada entre o servidor e _API_ GraphQL para otimizar consultas e mapear relacionamento entre recursos (ORM)	|
 
 ## Infraestrutura
 
