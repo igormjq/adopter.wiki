@@ -28,7 +28,6 @@ O objetivo geral do trabalho é implementar uma aplicação _mobile_ para promov
 
 * Estudar a utilização do _framework_ Vue.js  
 * Estudar utilização de _containers_ para estrutura da aplicação  
-* Estudar implementação de banco de _cache_ :sos:  
 * Elaborar diagrama ER
 * Elaborar casos de uso
 * Estudar acerca de tecnologias de autenticação via _web token_
@@ -61,9 +60,9 @@ Segue abaixo a lista de requisitos do sistema.
 * O usuário poderá registrar uma denúncia e endereçá-la a uma ONG. Assim, a ONG poderá consultar a nova denúncia para, caso aceita, publicá-la no mural.
 
 **RF006** - Postar animais achados perdidos
-* O usuário poderá registrar utilizar o mural para criar uma postagem de contéudo referente a um animal achados e perdidos.
+* O usuário poderá registrar utilizar o mural para criar uma postagem de conteúdo referente a um animal achados e perdidos.
 
-**RF007** - Possibilitar troca de mensagens entre usuários  :sos:
+**RF007** - Possibilitar troca de mensagens entre usuários  
  * Trata-se de um sistema de mensagem com caixa de entrada e também comentários na sessão de detalhamento de animal.  
   
 **RF008** - Gerar estatísticas de adoções e eventos publicados por intermédio da aplicação
@@ -150,19 +149,19 @@ Segue abaixo o cronograma proposto para o desenvolvimento do trabalho.
 
 |                                             	| Mar 	| Abr 	| Mai 	| Jun 	| Jul 	|
 |---------------------------------------------	|-----	|-----	|-----	|-----	|-----	|
-| Estudar tecnologias escolhidas              	|  ✅  	|  ✅  	|  🚧  	|  🔜  	|     	|
+| Estudar tecnologias escolhidas              	|  ✅  	|  ✅  	|  ✅  	|  ✅  	|  ✅   |
 | Elaborar diagrama ER                        	|  ✅  	|     	|     	|     	|     	|
 | Elaborar prototipação das telas             	|  ✅  	|  ✅  	|     	|     	|     	|
-| [Front-end] Elaborar interface gráfica      	|     	|  ✅  	|  🚧   	| 🔜   	|     	|
+| [Front-end] Elaborar interface gráfica      	|     	|  ✅  	|  ✅   |   ✅ | 🔜   	|
 | [Back-end] Implementar CRUD de animais      	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar CRUD de usuários     	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar CRUD de denúncias    	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar CRUD de eventos      	|  ✅  	|     	|     	|     	|     	|
 | [Back-end] Implementar autenticação         	|     	|  ✅  	|     	|     	|     	|
-| [Back-end] Implementar sistema de mensagens 	|     	|     	|  ❗️  	|     	|     	|
-| Deploy                                      	|     	|     	|     	|  🔜  	|     	|
-| Testar funcionalidades                      	|  ✅  	|  ❗️  	|  ❗️  	|  🔜  	|  🔜  	|
-| Escrever artigo                             	|  ✅  	|  ✅  	|  🚧  	|  🔜  	|  🔜  	|
+| [Back-end] Implementar sistema de mensagens 	|     	|     	|  ❗️  	|  ❗️  	|   ❗️  |
+| Deploy                                      	|     	|     	|     	|  ✅  	|     	|
+| Testar funcionalidades                      	|  ✅  	|  ❗️  	|  ❗️  	|  ✅ 	|  	|
+| Escrever artigo                             	|  ✅  	|  ✅  	|  ✅  	|  ✅  	|  ✅  	|
 
 
 # Projeções futuras
@@ -180,6 +179,6 @@ Legendas:
 ✅ - Tarefa concluída  
 🚧  - Tarefa em andamento  
 🔜  - Tarefa a ser desenvolvida  
-❗️  - Tarefa atrasada
+❗️  - Tarefa atrasada  
 :sos: - Incerteza / Alerta  
 :new: - Novidade  
